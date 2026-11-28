@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+
+<head>
+    
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <title>Wallpaper Calculator | RoyelDecore</title>
+
+    
+    <meta name="description" content="Free wallpaper calculator: estimate how many rolls of wallpaper your room needs.">
+
+    
+    <link rel="alternate" type="application/rss+xml" title="RoyelDecore blog" href="https://sairagill27.github.io/royeldecore-preview/blog/feed.xml">
+
+    
+        <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RoyelDecore">
+    <meta property="og:title" content="Wallpaper Calculator | RoyelDecore">
+    <meta property="og:description" content="Free wallpaper calculator: estimate how many rolls of wallpaper your room needs.">
+    <meta property="og:url" content="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator">
+    <meta property="og:image" content="https://sairagill27.github.io/royeldecore-preview/assets/images/logo.png">
+    <meta name="twitter:card" content="summary">
+    
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+        crossorigin="anonymous">
+
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    
+    <link rel="stylesheet" href="https://sairagill27.github.io/royeldecore-preview/assets/css/style.css">
+
+    
+        <link rel="canonical" href="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator">
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sairagill27.github.io/royeldecore-preview"},{"@type":"ListItem","position":2,"name":"Decor tools","item":"https://sairagill27.github.io/royeldecore-preview/tools"},{"@type":"ListItem","position":3,"name":"Wallpaper Calculator","item":"https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator"}]}</script>
+<meta name="robots" content="noindex, nofollow">
+</head>
+
+<body>
+    
+    <a class="visually-hidden-focusable" href="#main-content">Skip to main content</a>
+
+    
+    <header class="sgh-header sticky-top bg-white">
+
+    
+    <nav class="navbar navbar-expand-lg py-3" aria-label="Main navigation">
+        <div class="container-fluid px-3 px-lg-4">
+
+            
+            <a class="navbar-brand me-lg-4" href="https://sairagill27.github.io/royeldecore-preview">
+                <img src="https://sairagill27.github.io/royeldecore-preview/assets/images/logo.png" alt="RoyelDecore" class="sgh-logo">
+            </a>
+
+            
+            <button class="navbar-toggler border-0 shadow-none" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            
+            <div class="collapse navbar-collapse" id="mainNavbar">
+
+                
+                <ul class="navbar-nav me-auto mb-3 mb-lg-0 gap-lg-1">
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="https://sairagill27.github.io/royeldecore-preview">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="https://sairagill27.github.io/royeldecore-preview/shop">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="https://sairagill27.github.io/royeldecore-preview/blog">Blog</a>
+                    </li>
+
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Categories</a>
+                        <ul class="dropdown-menu sgh-dropdown">
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/wall-decor">Wall Décor</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/mirrors">Mirrors</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/islamic-decor">Islamic Décor</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/wall-clocks">Wall Clocks</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/decorative-pieces">Decorative Pieces</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/organizers">Organizers</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/shop/personalized-decor">Personalized Décor</a></li>
+                        </ul>
+                    </li>
+
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Tools</a>
+                        <ul class="dropdown-menu sgh-dropdown">
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/assistant">Ask the Assistant (free)</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/helper">Décor Helper (free)</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/tools/paint-calculator">Paint Calculator</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/tools/flooring-calculator">Flooring Calculator</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator">Wallpaper Calculator</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/tools/curtain-calculator">Curtain Calculator</a></li>
+                            <li><a class="dropdown-item" href="https://sairagill27.github.io/royeldecore-preview/tools/room-budget-planner">Room Budget Planner</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link " href="https://sairagill27.github.io/royeldecore-preview/about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="https://sairagill27.github.io/royeldecore-preview/contact">Contact</a>
+                    </li>
+                </ul>
+
+                
+                <div class="d-flex align-items-center gap-3">
+
+                    
+                    <button class="btn sgh-icon-btn" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#searchBar"
+                        aria-controls="searchBar" aria-expanded="false" aria-label="Open search">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    
+                    <a href="https://sairagill27.github.io/royeldecore-preview/cart" class="btn sgh-icon-btn position-relative" aria-label="Shopping cart">
+                        <i class="bi bi-bag"></i>
+                                                                    </a>
+
+                    
+                                        <div class="d-flex gap-2 ms-lg-2">
+                        <a href="https://sairagill27.github.io/royeldecore-preview/login" class="btn btn-outline-primary rounded-pill px-3">Login</a>
+                        <a href="https://sairagill27.github.io/royeldecore-preview/register" class="btn btn-primary rounded-pill px-3">Register</a>
+                    </div>
+                    
+                    
+                    
+                </div> 
+            </div> 
+        </div> 
+    </nav>
+
+    
+    <div class="collapse border-top" id="searchBar">
+        <div class="container py-3">
+            <form action="https://sairagill27.github.io/royeldecore-preview/search" method="GET" role="search">
+                <div class="d-flex align-items-center gap-2">
+
+                    <div class="input-group input-group-lg">
+                        <input type="search" name="q" class="form-control"
+                            placeholder="Search décor products, ideas and articles…" aria-label="Search">
+                        <button class="btn btn-primary px-4" type="submit">Search</button>
+                    </div>
+
+                    
+                    <button class="btn sgh-icon-btn" type="button"
+                        data-bs-toggle="collapse" data-bs-target="#searchBar"
+                        aria-controls="searchBar" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</header>
+    
+    <main id="main-content">
+        
+
+<section class="sgh-tool-head">
+    <div class="sgh-head-glow" aria-hidden="true"></div>
+    <div class="sgh-head-photo" aria-hidden="true">
+        <img src="https://sairagill27.github.io/royeldecore-preview/storage/page-headers/tools.jpg?v=1795426470" alt="" width="1600" height="700" loading="eager" decoding="async">
+    </div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <g id="tl-leaf">
+            <path d="M0 0C8 -10 28 -12 44 0C28 12 8 10 0 0Z"/>
+            <path d="M3 0L38 0" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1"/>
+        </g>
+        <g id="tl-branch">
+            <path d="M30 0C60 80 10 160 50 260" fill="none" stroke="#a9c4ae" stroke-width="2" stroke-linecap="round"/>
+            <use href="#tl-leaf" transform="translate(39 36) rotate(35) scale(.85)"/>
+            <use href="#tl-leaf" transform="translate(40 72) rotate(148)"/>
+            <use href="#tl-leaf" transform="translate(37 110) rotate(30) scale(1.1)"/>
+            <use href="#tl-leaf" transform="translate(34 148) rotate(152) scale(1.05)"/>
+            <use href="#tl-leaf" transform="translate(34 188) rotate(28)"/>
+            <use href="#tl-leaf" transform="translate(40 230) rotate(155) scale(.9)"/>
+            <use href="#tl-leaf" transform="translate(50 260) rotate(85) scale(.8)"/>
+        </g>
+    </defs>
+</svg>
+<svg class="sgh-tool-leaves sgh-tool-leaves--a" viewBox="-30 0 170 280" aria-hidden="true" focusable="false"><use href="#tl-branch"/></svg>
+<svg class="sgh-tool-leaves sgh-tool-leaves--b" viewBox="-30 0 170 280" aria-hidden="true" focusable="false"><use href="#tl-branch"/></svg>    <div class="container position-relative">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb small mb-3">
+                <li class="breadcrumb-item"><a href="https://sairagill27.github.io/royeldecore-preview">Home</a></li>
+                <li class="breadcrumb-item"><a href="https://sairagill27.github.io/royeldecore-preview/tools">Décor tools</a></li>
+                <li class="breadcrumb-item active" aria-current="page">Wallpaper Calculator</li>
+            </ol>
+        </nav>
+
+        <div class="sgh-tool-head-row">
+            <span class="sgh-tool-head-icon" aria-hidden="true"><i class="bi bi-card-image"></i></span>
+            <div>
+                <span class="sgh-tool-badge"><i class="bi bi-stars" aria-hidden="true"></i> Free tool</span>
+                <h1 class="sgh-tool-head-title">Wallpaper Calculator</h1>
+                <p class="sgh-tool-head-text">Count the rolls of wallpaper for your walls.</p>
+            </div>
+        </div>
+
+                    <ul class="sgh-tool-gets">
+                                    <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Rolls of wallpaper</li>
+                                    <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Wall area</li>
+                            </ul>
+            </div>
+</section>
+
+<div class="container py-4 py-lg-5">
+    <div class="row g-4">
+
+        
+        <div class="col-lg-7">
+            
+            <form method="POST" action="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator" data-tool-form novalidate>
+                <input type="hidden" name="_token" value="9VPIeA62qtcK76knioxr0N8j01RH8SgDlhhXQWcb" autocomplete="off">
+                
+                
+                
+    
+    <div class="sgh-step">
+        <h2 class="sgh-step-title"><span>1</span> Your room</h2>
+        <p class="sgh-step-intro">Measure the walls you want to cover.</p>
+
+        <div class="mb-3">
+    <span class="form-label d-block">Measuring in</span>
+    <div class="btn-group" role="group" aria-label="Unit of measurement">
+        <input type="radio" class="btn-check" name="unit" id="unit-ft" value="ft" autocomplete="off" checked>
+        <label class="btn btn-outline-primary btn-sm px-3" for="unit-ft">Feet</label>
+
+        <input type="radio" class="btn-check" name="unit" id="unit-m" value="m" autocomplete="off" >
+        <label class="btn btn-outline-primary btn-sm px-3" for="unit-m">Metres</label>
+    </div>
+</div>
+        <div class="row gx-3">
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-length" class="form-label">Room length <span class="text-danger" aria-hidden="true">*</span></label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-length" name="length" value=""
+               class="form-control "
+                data-required                >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="length"></div>
+    </div>            </div>
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-width" class="form-label">Room width <span class="text-danger" aria-hidden="true">*</span></label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-width" name="width" value=""
+               class="form-control "
+                data-required                >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="width"></div>
+    </div>            </div>
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-height" class="form-label">Wall height <span class="text-danger" aria-hidden="true">*</span></label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-height" name="height" value=""
+               class="form-control "
+                data-required                >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="height"></div>
+    </div>            </div>
+            <div class="col-sm-3">
+                <div class="mb-3">
+    <label for="f-doors" class="form-label">Doors</label>
+    <div class="input-group">
+        <input type="number" step="1" min="0" inputmode="decimal"
+               id="f-doors" name="doors" value="1"
+               class="form-control "
+                              >
+            </div>
+    <div class="sgh-field-error" data-error-for="doors"></div>
+    </div>            </div>
+            <div class="col-sm-3">
+                <div class="mb-3">
+    <label for="f-windows" class="form-label">Windows</label>
+    <div class="input-group">
+        <input type="number" step="1" min="0" inputmode="decimal"
+               id="f-windows" name="windows" value="2"
+               class="form-control "
+                              >
+            </div>
+    <div class="sgh-field-error" data-error-for="windows"></div>
+    </div>            </div>
+        </div>
+    </div>
+
+    
+    <div class="sgh-step">
+        <h2 class="sgh-step-title"><span>2</span> Your wallpaper</h2>
+        <p class="sgh-step-intro">Use the roll size printed on the label.</p>
+
+        <div class="row gx-3">
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-rollw" class="form-label">Roll width <span class="text-danger" aria-hidden="true">*</span></label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-rollw" name="rollw" value="1.75"
+               class="form-control "
+                data-required                 data-default-m="0.53" data-default-ft="1.75" >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="rollw"></div>
+            <div class="form-text">A standard roll is 0.53 m (about 1.75 ft) wide.</div>
+    </div>            </div>
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-rolll" class="form-label">Roll length <span class="text-danger" aria-hidden="true">*</span></label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-rolll" name="rolll" value="33"
+               class="form-control "
+                data-required                 data-default-m="10" data-default-ft="33" >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="rolll"></div>
+            <div class="form-text">A standard roll is 10 m (about 33 ft) long.</div>
+    </div>            </div>
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-repeat" class="form-label">Pattern repeat</label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-repeat" name="repeat" value="0"
+               class="form-control "
+                              >
+                    <span class="input-group-text" data-u="len">ft</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="repeat"></div>
+            <div class="form-text">Printed on the roll. Use 0 for a plain paper.</div>
+    </div>            </div>
+            <div class="col-sm-6">
+                <div class="mb-3">
+    <label for="f-price" class="form-label">Price of one roll</label>
+    <div class="input-group">
+        <input type="number" step="any" min="0" inputmode="decimal"
+               id="f-price" name="price" value=""
+               class="form-control "
+                              >
+                    <span class="input-group-text">Rs.</span>
+            </div>
+    <div class="sgh-field-error" data-error-for="price"></div>
+            <div class="form-text">Optional, to work out the cost.</div>
+    </div>            </div>
+        </div>
+    </div>
+
+
+                <div class="sgh-tool-actions">
+                    <button type="submit" class="btn sgh-btn-dark rounded-pill px-5 py-2">
+                        <i class="bi bi-calculator me-1" aria-hidden="true"></i> Calculate
+                    </button>
+                    <a href="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator" class="btn btn-outline-secondary rounded-pill px-4 py-2">
+                        <i class="bi bi-arrow-counterclockwise me-1" aria-hidden="true"></i> Reset
+                    </a>
+                </div>
+            </form>
+        </div>
+
+        
+        <div class="col-lg-5">
+            <div class="sgh-result-wrap">
+                <div class="sgh-result-card" id="result">
+                    <h2 class="sgh-result-title"><i class="bi bi-calculator" aria-hidden="true"></i> Your result</h2>
+
+                    <div id="toolResults" aria-live="polite">
+                                                    <div class="sgh-res-empty">
+                                <i class="bi bi-card-image" aria-hidden="true"></i>
+                                <p>Fill in the measurements to see your result.</p>
+                            </div>
+                                            </div>
+
+                    <p class="sgh-res-disclaimer">
+                        <i class="bi bi-info-circle" aria-hidden="true"></i>
+                        These results are estimates to help you plan. Real needs depend on your room, the material
+                        and how it is fitted, so please check with your supplier before you buy.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+            <section class="sgh-how mt-5" aria-labelledby="how-title">
+            <h2 id="how-title" class="h4 mb-3">How we calculate</h2>
+                <div class="row g-3">
+        <div class="col-md-4">
+            <div class="sgh-how-card">
+                <span class="sgh-how-num">1</span>
+                <h3>Strips per roll</h3>
+                <p>Each strip is as tall as your wall, plus the pattern repeat so the pattern lines up. The roll length divided by the strip height, rounded down, gives the strips in one roll.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="sgh-how-card">
+                <span class="sgh-how-num">2</span>
+                <h3>Strips needed</h3>
+                <p>The distance around the room divided by the roll width, rounded up. Doors and windows save a few strips, so we take off the width they cover.</p>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="sgh-how-card">
+                <span class="sgh-how-num">3</span>
+                <h3>Rolls to buy</h3>
+                <p>The strips needed divided by the strips in one roll, rounded up to whole rolls. Multiply by the roll price for the estimated cost.</p>
+            </div>
+        </div>
+    </div>
+        </section>
+    
+    
+    <div class="mt-5">
+        <h2 class="h5 mb-3">More décor tools</h2>
+        <nav class="sgh-pills" aria-label="Décor tools">
+                            <a href="https://sairagill27.github.io/royeldecore-preview/tools/paint-calculator" class="sgh-pill ">Paint Calculator</a>
+                            <a href="https://sairagill27.github.io/royeldecore-preview/tools/flooring-calculator" class="sgh-pill ">Flooring Calculator</a>
+                            <a href="https://sairagill27.github.io/royeldecore-preview/tools/wallpaper-calculator" class="sgh-pill active">Wallpaper Calculator</a>
+                            <a href="https://sairagill27.github.io/royeldecore-preview/tools/curtain-calculator" class="sgh-pill ">Curtain Calculator</a>
+                            <a href="https://sairagill27.github.io/royeldecore-preview/tools/room-budget-planner" class="sgh-pill ">Room Budget Planner</a>
+                    </nav>
+    </div>
+</div>
+
+    </main>
+
+    
+    <footer class="sgh-footer mt-5">
+
+    
+    <div class="sgh-footer-newsletter">
+        <div class="container py-4">
+            <div class="row align-items-center g-3">
+
+                <div class="col-lg-6">
+                    <h2 class="h4 text-white mb-1">Get fresh décor ideas</h2>
+                    <p class="mb-0 small">Join our newsletter for décor inspiration, tips and new arrivals.</p>
+                </div>
+
+                <div class="col-lg-6">
+                    
+                    <form action="https://sairagill27.github.io/royeldecore-preview/newsletter" method="POST">
+                        <input type="hidden" name="_token" value="9VPIeA62qtcK76knioxr0N8j01RH8SgDlhhXQWcb" autocomplete="off">
+                        
+                        <div class="sgh-hp" aria-hidden="true">
+                            <label for="nl-company">Leave this field empty</label>
+                            <input type="text" id="nl-company" name="company" tabindex="-1" autocomplete="off">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="newsletter-email" class="visually-hidden">Email address</label>
+                            <input type="email" id="newsletter-email" name="email" maxlength="255"
+                                class="form-control" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-light px-4">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="container py-5">
+        <div class="row g-4">
+
+            
+            <div class="col-lg-4 col-md-12">
+                <a href="https://sairagill27.github.io/royeldecore-preview" class="sgh-footer-logo-box d-inline-block">
+                    <img src="https://sairagill27.github.io/royeldecore-preview/assets/images/logo.png" alt="RoyelDecore" height="44">
+                </a>
+                <p class="mt-3 small pe-lg-5">
+                    Thoughtful home décor ideas, practical tools, and beautiful décor
+                    products to help you create a home you love.
+                </p>
+
+                
+                <div class="d-flex gap-2">
+                    <a href="#" class="sgh-social" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="sgh-social" aria-label="Pinterest"><i class="bi bi-pinterest"></i></a>
+                    <a href="#" class="sgh-social" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+                </div>
+            </div>
+
+            
+            <div class="col-lg-2 col-6 offset-lg-1">
+                <h2 class="h6 sgh-footer-title">Shop</h2>
+                <ul class="list-unstyled small">
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/shop">All Products</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/shop/wall-decor">Wall Décor</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/shop/mirrors">Mirrors</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/shop/islamic-decor">Islamic Décor</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/cart">Cart</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="col-lg-2 col-6">
+                <h2 class="h6 sgh-footer-title">Explore</h2>
+                <ul class="list-unstyled small">
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/blog">Blog</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/tools">Décor Tools</a></li>
+                                        <li><a href="https://sairagill27.github.io/royeldecore-preview/search">Search</a></li>
+                </ul>
+            </div>
+
+            
+            <div class="col-lg-2 col-6">
+                <h2 class="h6 sgh-footer-title">Company</h2>
+                <ul class="list-unstyled small">
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/about">About Us</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/contact">Contact</a></li>
+                    <li class="sgh-contact-item"><i class="bi bi-envelope" aria-hidden="true"></i> <a href="mailto:royeldecore@gmail.com">royeldecore@gmail.com</a></li>
+    <li class="sgh-contact-item"><i class="bi bi-telephone" aria-hidden="true"></i> <a href="tel:+923392629661">+92 339 2629661</a></li>
+    <li class="sgh-contact-item"><i class="bi bi-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/923392629661" target="_blank" rel="noopener noreferrer">WhatsApp us</a></li>
+                    <li><a href="https://sairagill27.github.io/royeldecore-preview/account">My Account</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    
+    <div class="sgh-footer-bottom">
+        <div class="container py-3">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small">
+
+                
+                <span>© 2026 RoyelDecore. All rights reserved.</span>
+
+                <ul class="list-inline mb-0">
+                    <li class="list-inline-item"><a href="https://sairagill27.github.io/royeldecore-preview/privacy-policy">Privacy Policy</a></li>
+                    <li class="list-inline-item"><a href="https://sairagill27.github.io/royeldecore-preview/terms">Terms &amp; Conditions</a></li>
+                    <li class="list-inline-item"><a href="https://sairagill27.github.io/royeldecore-preview/disclaimer">Disclaimer</a></li>
+                    <li class="list-inline-item"><a href="https://sairagill27.github.io/royeldecore-preview/affiliate-disclosure">Affiliate Disclosure</a></li>
+                    <li class="list-inline-item"><a href="https://sairagill27.github.io/royeldecore-preview/cookies">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+    
+    
+    
+    <a href="https://sairagill27.github.io/royeldecore-preview/assistant" class="sgh-chat-fab btn sgh-btn-dark rounded-pill shadow px-3 py-2"
+       aria-label="Ask our décor assistant">
+        <i class="bi bi-chat-heart" aria-hidden="true"></i><span class="d-none d-sm-inline ms-2">Ask us</span>
+    </a>
+
+    
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    
+    <script src="https://sairagill27.github.io/royeldecore-preview/assets/js/layout.js" defer></script>
+        <script src="https://sairagill27.github.io/royeldecore-preview/assets/js/tools.js" defer></script>
+<div style="position:fixed;left:12px;bottom:12px;z-index:2000;background:#ffc107;color:#2e3a2f;padding:6px 14px;border-radius:999px;font:600 13px/1.4 system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.25)">Preview for the team &middot; view only</div>
+<script>
+(function () {
+    var say = function () { alert('This is a view-only preview. Forms, the cart, sign-in, the calculators and the chat are switched off.'); };
+    document.addEventListener('submit', function (e) { e.preventDefault(); e.stopImmediatePropagation(); say(); }, true);
+    var realFetch = window.fetch;
+    window.fetch = function (url, options) {
+        if (options && options.method && String(options.method).toUpperCase() !== 'GET') { return Promise.reject(new Error('preview')); }
+        return realFetch.apply(this, arguments);
+    };
+})();
+</script>
+</body>
+
+</html>
