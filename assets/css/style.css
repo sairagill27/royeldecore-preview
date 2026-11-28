@@ -6271,3 +6271,92 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid rgba(154, 116, 40, 0.55
 }
 .sgh-cta-band h2 { color: #fff; }
 .sgh-cta-band p { color: rgba(255, 255, 255, 0.86) !important; }
+
+/* =====================================================
+   66. BLOG CARDS: smaller, tidier and more designed.
+   To change the picture shape, edit only --sgh-post-image-ratio: "16 / 9" is a short picture,
+   "21 / 9" is even shorter, and "4 / 3" is taller.
+   ===================================================== */
+:root { --sgh-post-image-ratio: 16 / 9; }
+
+.sgh-post {
+    background: #fff;
+    border: 1px solid rgba(201, 160, 74, 0.22) !important;
+    transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+}
+.sgh-post:hover {
+    transform: translateY(-4px);
+    border-color: rgba(201, 160, 74, 0.55) !important;
+    box-shadow: 0 14px 34px rgba(70, 52, 20, 0.12) !important;
+}
+
+.sgh-post-media {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: var(--sgh-post-image-ratio);
+    background: linear-gradient(135deg, #E8EFE6, #D3E1D0);
+}
+.sgh-post-media img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
+.sgh-post:hover .sgh-post-media img,
+.sgh-featured-post:hover .sgh-post-media img { transform: scale(1.05); }
+.sgh-post-ph { display: flex; align-items: center; justify-content: center; height: 100%; font-size: 2.4rem; color: #6B8F71; }
+
+/* One article on the home page: a slim horizontal card */
+.sgh-post--wide .sgh-post-media { height: 100%; min-height: 190px; aspect-ratio: auto; }
+
+.sgh-post-cat {
+    padding: 0.15rem 0.65rem;
+    border-radius: 999px;
+    background: #F4E6C4;
+    color: #7A5A22;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+}
+.sgh-post-cat:hover { background: #EBD79F; color: #5F4416; }
+.sgh-post-meta { font-size: 0.78rem; color: var(--sgh-muted); }
+
+.sgh-post-title {
+    margin: 0 0 0.4rem;
+    font-family: 'Playfair Display', Georgia, serif;
+    font-size: 1.08rem;
+    font-weight: 600;
+    line-height: 1.3;
+}
+.sgh-post-title a { color: var(--sgh-charcoal); text-decoration: none; }
+.sgh-post-title a:hover { color: var(--sgh-forest); }
+
+.sgh-post-text {
+    margin: 0 0 0.8rem;
+    color: var(--sgh-muted);
+    font-size: 0.86rem;
+    line-height: 1.55;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.sgh-post-more { display: inline-flex; align-items: center; gap: 0.35rem; color: var(--sgh-forest); font-size: 0.85rem; font-weight: 600; text-decoration: none; }
+.sgh-post-more i { transition: transform 0.2s; }
+.sgh-post:hover .sgh-post-more i { transform: translateX(4px); }
+
+/* The featured article at the top of the blog page: smaller than before */
+.sgh-featured-post {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid rgba(201, 160, 74, 0.3);
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(70, 52, 20, 0.08);
+}
+.sgh-featured-post .sgh-post-media { height: 100%; min-height: 210px; aspect-ratio: auto; }
+@media (min-width: 992px) { .sgh-featured-post .sgh-post-media { min-height: 240px; } }
+.sgh-featured-body { padding: 1.25rem 1.4rem; }
+@media (min-width: 992px) { .sgh-featured-body { padding: 1.5rem 1.8rem; } }
+.sgh-featured-title { margin: 0 0 0.5rem; font-size: clamp(1.2rem, 2vw, 1.5rem); line-height: 1.25; }
+.sgh-featured-title a { color: var(--sgh-charcoal); text-decoration: none; }
+.sgh-featured-title a:hover { color: var(--sgh-forest); }
+.sgh-featured-text { margin-bottom: 0.9rem; font-size: 0.92rem; -webkit-line-clamp: 2; line-clamp: 2; }
