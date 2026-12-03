@@ -6478,3 +6478,39 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid rgba(154, 116, 40, 0.55
 .sgh-fb-menu .sgh-fb-price .form-control { width: 100%; }
 
 .sgh-fb-count { font-size: 0.9rem; color: var(--sgh-muted); }
+
+/* =====================================================
+   70. PRODUCT PAGE PHOTO: the whole picture, in a frame, below the green strip
+   ===================================================== */
+.sgh-pd-strip { padding: 1.1rem 0 1.5rem; }
+.sgh-pd-card { margin-top: 1.25rem; }
+
+/* The whole picture is shown (nothing is cut off), in a soft cream frame */
+.sgh-pd-media {
+    padding: 0.6rem;
+    background: #FBF6EA;
+    border: 1px solid rgba(201, 160, 74, 0.35);
+}
+.sgh-pd-media img { object-fit: contain; border-radius: 12px; }
+
+.sgh-pd-gallery .carousel-inner { background: #FBF6EA; border: 1px solid rgba(201, 160, 74, 0.35); }
+.sgh-pd-gallery .ratio { background: #FBF6EA !important; }
+.sgh-pd-gallery .carousel-item img { object-fit: contain !important; padding: 0.6rem; border-radius: 16px; }
+
+/* A small design strip under the picture */
+.sgh-pd-under { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; padding: 0; list-style: none; }
+.sgh-pd-under li {
+    flex: 1 1 9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.6rem 0.8rem;
+    background: #FBF6EA;
+    border: 1px solid rgba(201, 160, 74, 0.3);
+    border-radius: 14px;
+    font-size: 0.85rem;
+    color: var(--sgh-charcoal);
+}
+.sgh-pd-under i { color: #9A7428; font-size: 1.1rem; }
+.sgh-pd-under a { color: var(--sgh-forest); font-weight: 500; text-decoration: none; }
+.sgh-pd-under a:hover { text-decoration: underline; }
